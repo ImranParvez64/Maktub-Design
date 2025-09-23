@@ -1,0 +1,26 @@
+[
+  {
+    "id": "post-001",
+    "category": "Music"
+  },
+  {
+    "id": "post-002",
+    "category": "Culture"
+  },
+  {
+    "id": "post-003",
+    "category": "Travel"
+  },
+  {
+    "id": "post-004",
+    "category": "Innovation"
+  },
+  {
+    "id": "post-005",
+    "category": "Food"
+  },
+  {
+    "id": "post-006",
+    "category": "DIY"
+  }
+]
